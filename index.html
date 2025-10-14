@@ -39,20 +39,20 @@ http://www.tooplate.com/view/2109-the-card
           <a class="tm-nav-menu" href="#" data-page="tm-nav">Menu</a>
           <ul id="tm-nav-links">
             <li class="tm-nav-item active">
-              <a href="#" data-linkid="0" data-align="right" class="tm-nav-link">Intro</a>
+              <a href="#" data-linkid="none" data-align="right" class="tm-nav-link">Intro</a>
             </li>
             <li class="tm-nav-item">
-              <a href="#" data-linkid="1" data-align="right" class="tm-nav-link">About</a>
+              <a href="#" data-linkid="first" data-align="right" class="tm-nav-link">About</a>
             </li>
             <li class="tm-nav-item">
               <a
                 href="#"
-                data-linkid="2"
+                data-linkid="seconde"
                 data-align="middle"
                 class="tm-nav-link">Work</a>
             </li>
             <li class="tm-nav-item">
-              <a href="#" data-linkid="3" data-align="left" class="tm-nav-link">Contact</a>
+              <a href="#" data-linkid="third" data-align="left" class="tm-nav-link">Contact</a>
             </li>
           </ul>
         </nav>
@@ -71,7 +71,7 @@ http://www.tooplate.com/view/2109-the-card
             <!-- Site content -->
             <div class="tm-content">
               <!-- Section 0 Introduction -->
-              <section class="tm-section tm-section-0">
+              <section class="tm-section active" id="none-tm-section">
                 <h2 class="tm-section-title mb-3 font-weight-bold">
                   Introduction
                 </h2>
@@ -87,7 +87,7 @@ http://www.tooplate.com/view/2109-the-card
               </section>
 
               <!-- Section 1 About Me -->
-              <section class="tm-section tm-section-1">
+              <section class="tm-section" id="first-tm-section">
                 <div class="tm-textbox tm-textbox-2 tm-bg-dark">
                   <h2 class="tm-text-blue mb-4">About Me</h2>
                   <p class="mb-4">
@@ -109,7 +109,7 @@ http://www.tooplate.com/view/2109-the-card
               </section>
 
               <!-- Section 2 Work (Gallery) -->
-              <section class="tm-section tm-section-2 mx-auto">
+              <section class="tm-section mx-auto" id="seconde-tm-section">
                 <div class="grid tm-gallery">
                   <figure class="effect-goliath tm-gallery-item">
                     <img src="img/01.jpg" alt="Image 1" class="" />
@@ -247,7 +247,7 @@ http://www.tooplate.com/view/2109-the-card
               </section>
 
               <!-- Section 3 Contact -->
-              <!-- <section class="tm-section tm-section-3 tm-section-left">
+              <section class="tm-section tm-section-left" id="third-tm-section">
                 <form action="" class="tm-contact-form" method="post">
                   <div class="form-group mb-4">
                     <input
@@ -285,7 +285,7 @@ http://www.tooplate.com/view/2109-the-card
                     </button>
                   </div>
                 </form>
-              </section> -->
+              </section>
             </div>
           </div>
         </div>

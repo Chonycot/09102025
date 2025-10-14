@@ -113,15 +113,26 @@ footer a:visited {
 }
 
 .tm-content {
+  position: relative;
   padding-bottom: 50px;
   display: flex;
   justify-content: flex-end;
   width: 100%;
+  height: 900px;
 }
 
 .tm-section {
+  position: absolute;
   margin-right: 75px;
   max-width: 100%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.tm-section.active {
+  opacity: 1;
+  visibility: visible;
 }
 
 .tm-section-title {
@@ -141,14 +152,31 @@ footer a:visited {
   padding: 60px 40px 60px;
 }
 
-.tm-section-0 {
+#none-tm-section {
   margin-top: 70px;
   max-width: 575px;
+  background: url("img\photo-02.jpg");
 }
 
-.tm-section-1 {
+#first-tm-section {
   margin-top: 70px;
   max-width: 420px;
+  background: url("img/photo-03.jpg");
+
+}
+
+
+
+#seconde-tm-section{
+  background: url("img/photo-04.jpg");
+}
+
+#third-tm-section{
+  width: 100%;
+  max-width: 400px;
+  margin-left: 40px;
+  margin-right: auto;
+  margin-top: -50px;
 }
 
 .tm-link:link,
