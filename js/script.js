@@ -30,11 +30,39 @@ menuItems.forEach(menuItem => {
 
 const buttons = document.querySelectorAll('.tm-nav-link');
 const list = document.querySelectorAll('.tm-section');
+let imgArray = [
+    'url("img/photo-02.jpg")', 
+    'url("img/photo-03.jpg")', 
+    'url("img/photo-04.jpg")', 
+    'url("img/photo-05.jpg")'
+]; // массив с ссылками на картинки
+
+document.addEventListener('DOMContentLoaded', function(){
+    const activeSection = document.querySelector('.tm-section.active') || document.querySelector('.tm-section');
+    if (activeSection) {
+        const activeId = activeSection.id;
+        const sectionNumber = activeId.split('-')[1];
+        const imgIndex = parseInt(sectionNumber) || 0;
+        if (imgIndex >= 0 && imgIndex < imgArray.length) {
+            document.body.style.backgroundImage = imgArray[imgIndex];
+        }
+    }
+})
 
 buttons.forEach(button => {
     button.addEventListener('click', () => {
         const targetList = button.getAttribute('data-linkid');
-        const activeList = document.getElementById(`${targetList}-tm-section`);
+        const activeList = document.getElementById(`tm-section-${targetList}`);
+
+        function changeImage() {
+            i = parseInt(targetList);
+            if (i > imgArray.length - 1) {
+                i = 0;
+            } else {
+                document.body.style.backgroundImage = imgArray[i];
+            }
+        }
+
 
         // Скрываем все страницы
         list.forEach(page => {
@@ -48,8 +76,13 @@ buttons.forEach(button => {
             // Скрываем все и показываем нужную
             list.forEach(page => page.classList.remove('active'));
             if (activeList) activeList.classList.add('active');
+            changeImage();
         }
     });
 });
+
+
+
+
 
 

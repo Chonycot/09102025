@@ -14,6 +14,10 @@ body {
   color: #ffffff;
   overflow-x: hidden;
   background: #25332e;
+  background-attachment: fixed;
+  background-size: cover;
+  /* или любое другое значение, которое ты хочешь */
+
 }
 
 a {
@@ -69,6 +73,7 @@ footer a:visited {
   visibility: hidden;
   transition: opacity 0.3s ease, visibility 0.3s ease;
 }
+
 #tm-nav-links.active {
   opacity: 1;
   visibility: visible;
@@ -152,26 +157,20 @@ footer a:visited {
   padding: 60px 40px 60px;
 }
 
-#none-tm-section {
+#tm-section-0 {
   margin-top: 70px;
   max-width: 575px;
-  background: url("img\photo-02.jpg");
 }
 
-#first-tm-section {
+#tm-section-1 {
   margin-top: 70px;
   max-width: 420px;
-  background: url("img/photo-03.jpg");
 
 }
 
+#tm-section-2 {}
 
-
-#seconde-tm-section{
-  background: url("img/photo-04.jpg");
-}
-
-#third-tm-section{
+#tm-section-3 {
   width: 100%;
   max-width: 400px;
   margin-left: 40px;
