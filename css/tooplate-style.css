@@ -71,7 +71,7 @@ footer a:visited {
   list-style: none;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
 }
 
 #tm-nav-links.active {
@@ -118,10 +118,18 @@ footer a:visited {
 }
 
 .tm-content {
-  position: relative;
+  position: absolute;
   padding-bottom: 50px;
   display: flex;
   justify-content: flex-end;
+  width: 100%;
+  height: 900px;
+}
+.tm-content_1 {
+  position: absolute;
+  padding-bottom: 50px;
+  display: flex;
+  justify-content: center;
   width: 100%;
   height: 900px;
 }
@@ -132,13 +140,14 @@ footer a:visited {
   max-width: 100%;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
 }
 
 .tm-section.active {
   opacity: 1;
   visibility: visible;
 }
+
 
 .tm-section-title {
   font-size: 3.4rem;
@@ -168,8 +177,6 @@ footer a:visited {
 
 }
 
-#tm-section-2 {}
-
 #tm-section-3 {
   width: 100%;
   max-width: 400px;
@@ -196,7 +203,8 @@ footer a:visited {
 }
 
 .tm-bottom-container {
-  position: absolute;
+  position:absolute;
+  top: 1000px;
   bottom: 0;
   left: 0;
 }
@@ -227,7 +235,13 @@ footer {
 
 .tm-gallery-item {
   margin: 0 10px;
+  width: 600px;
 }
+
+.tm-gallery-item_img{
+    height: 500px;
+    width: 600px;
+  }
 
 .slick-dots {
   bottom: 5px;
@@ -274,7 +288,7 @@ footer {
   position: relative;
   float: left;
   overflow: hidden;
-  max-width: 200px;
+  max-width: 380px;
   height: auto;
   background: #3085a3;
   text-align: center;
@@ -726,3 +740,78 @@ figure.effect-goliath:hover p {
 .tm-static {
   position: static;
 }
+
+
+/* Кнопки «Назад» и «Вперёд» */
+.prev,
+.next {
+  position: absolute;
+  /* Позволяет располагать кнопки поверх слайдов */
+  top: 50%;
+  /* Размещаем по вертикали по центру */
+  transform: translateY(-50%);
+  /* Сдвигаем кнопки вверх на половину их высоты */
+  background: rgba(0, 0, 0, 0.5);
+  /* Полупрозрачный фон кнопок */
+  color: white;
+  /* Белый цвет текста */
+  border: none;
+  /* Убираем границы */
+  padding: 10px;
+  /* Отступы внутри кнопки */
+  cursor: pointer;
+  /* Изменяем курсор на указатель */
+  font-size: 18px;
+  /* Размер шрифта */
+  font-weight: bold;
+  /* Делаем текст жирным */
+  z-index: 2;
+  /* Размещаем кнопки выше всех элементов */
+}
+
+/* Позиционируем кнопку «Назад» слева */
+.prev {
+  left: 10px;
+}
+
+/* Позиционируем кнопку «Вперёд» справа */
+.next {
+  right: 10px;
+}
+
+/* Основной контейнер слайдера */
+/* Основной контейнер слайдера */
+.slider {
+  width: 400px;
+  /* Фиксированная ширина слайдера */
+  overflow: hidden;
+  /* Обрезаем всё, что выходит за границы контейнера */
+  position: relative;
+  /* Необходимо для правильного позиционирования кнопок */
+}
+
+/* Контейнер всех слайдов */
+.sliders {
+  display: flex;
+  /* Размещаем слайды в одну линию */
+  transition: transform 0.5s ease-in-out;
+  /* Анимация плавного смещения */
+}
+
+/* Каждый отдельный слайд */
+.slide {
+  width: 100%;
+  /* Занимает всю ширину контейнера */
+  flex-shrink: 0;
+  /* Запрещаем уменьшение размера слайдов */
+}
+
+/* Стили для изображений */
+.slide img {
+
+  width: 100%;
+  /* Картинки растягиваются на весь слайд */
+  display: block;
+  /* Убираем пробелы вокруг изображений */
+}
+
